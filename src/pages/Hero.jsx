@@ -10,7 +10,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-gradient-to-r from-yellow-100 to-purple-100 "
+      className="relative overflow-hidden bg-gradient-to-r from-blue-100 to-purple-100 "
     >
       <article className="container mx-auto px-4 py-20 md:py-32 flex flex-col md:flex-row items-center">
         <div className="md:w-1/2 mb-10 md:mb-0">
@@ -68,7 +68,7 @@ const Hero = () => {
             className='bg-yellow-200 rounded-full w-64 h-64 absolute -bottom-10 right-10 opacity-40 '
             aria-hidden="true"
           ></span>
-          <img
+<img
             src={hero}
             alt="Hình ảnh minh họa quản lý sức khỏe học đường"
             className='relative z-10 rounded-full shadow-2xl w-100 h-100 max-w-xs md:max-w-sm object-cover'
